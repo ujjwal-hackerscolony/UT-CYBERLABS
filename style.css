@@ -71,7 +71,15 @@ a {
 .navigation {
     display: flex;
     align-items: center;
-    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    max-width: 100%;
+}
+
+.navigation a {
+    display: inline-block;
+    white-space: nowrap;
 }
 
 .navigation a {
