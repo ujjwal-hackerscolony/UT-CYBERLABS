@@ -1,11 +1,25 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact UT CyberLabs">
     <title>Contact | UT CyberLabs</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Sirf layout, koi color change nahi */
+        .contact-form { margin-top: 24px; }
+        .contact-form input,
+        .contact-form textarea {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            margin-top: 6px;
+            padding: 10px;
+            font: inherit;
+        }
+        .contact-form button { padding: 10px 20px; font: inherit; cursor: pointer; }
+    </style>
 </head>
 <body>
 
@@ -65,24 +79,25 @@
                 </a>
             </div>
 
-        </div>
-        <div class="contact-item">
-    <span>Email</span>
-    <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a>
-</div>
+            <div class="contact-item">
+                <span>Email</span>
+                <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a>
+            </div>
 
-<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-    <p><label>Name<br>
-        <input type="text" name="name" required></label></p>
-    <p><label>Email<br>
-        <input type="email" name="email" required></label></p>
-    <p><label>Website (optional)<br>
-        <input type="url" name="website"></label></p>
-    <p><label>Message<br>
-        <textarea name="message" rows="5" required></textarea></label></p>
-    <button type="submit">Send Message</button>
-</form>
-        
+            <form class="contact-form"
+                  action="https://formspree.io/f/YOUR_FORM_ID"
+                  method="POST">
+                <p><label>Name
+                    <input type="text" name="name" required></label></p>
+                <p><label>Email
+                    <input type="email" name="email" required></label></p>
+                <p><label>Website (optional)
+                    <input type="url" name="website" placeholder="https://"></label></p>
+                <p><label>Message
+                    <textarea name="message" rows="5" required></textarea></label></p>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
     </section>
 </main>
 
